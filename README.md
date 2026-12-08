@@ -4,6 +4,38 @@ Aplikasi absensi karyawan outsourcing berbasis **Laravel 13 + MySQL + Blade + Bo
 
 Seluruh waktu menggunakan zona waktu **Asia/Jakarta (WIB)** dan antarmuka berbahasa Indonesia.
 
+## Demo
+
+**Coba aplikasi secara online:** <https://attendancesystem.page.gd/attendance>
+
+> Demo publik menampilkan halaman absensi. Panel admin memerlukan akun administrator (lihat bagian [Akun Administrator](#akun-administrator)).
+
+## Tangkapan Layar
+
+### Halaman absensi publik
+
+<img src="docs/screenshots/attendance.jpeg" alt="Halaman absensi publik OS Attendance System" width="900">
+
+### Login administrator
+
+<img src="docs/screenshots/login.jpeg" alt="Halaman login administrator" width="900">
+
+### Dashboard administrator
+
+<img src="docs/screenshots/dashboard.jpeg" alt="Dashboard administrator dengan ringkasan kehadiran" width="900">
+
+### Data karyawan
+
+<img src="docs/screenshots/employees.jpeg" alt="Daftar karyawan pada panel admin" width="900">
+
+### Riwayat absensi
+
+<img src="docs/screenshots/attendances.jpeg" alt="Riwayat absensi dengan filter tanggal dan site" width="780">
+
+### Data site
+
+<img src="docs/screenshots/sites.jpeg" alt="Daftar site pada panel admin" width="900">
+
 ## Fitur
 
 ### Halaman absensi (publik)
